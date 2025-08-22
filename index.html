@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Portfolio of Mustafa Kafrawy - Web Developer, Programmer, and Problem Solver.">
+  <meta name="keywords" content="HTML, CSS, JavaScript, C++, Python, Portfolio">
+  <title>Mustafa Kafrawy CV</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body class="lightmode">
+
+  <button id="theme-toggle" class="theme-toggle">🌙 Dark Mode</button>
+
+  <section class="intro">
+    <img src="pics/Mustafa.jpg" alt="Mustafa" class="myImage">
+    <div class="info">
+    <div class="name"><b>Name : </b>Mustafa Mohamed El Kafrawy</div>
+    <div class="phonenumber"><b>Phone Number : </b>01001288443</div>
+    <div class="email"><b>Email : </b>mustafa.kafrawy123@gmail.com</div>
+    <div class="UNI"><b>University : </b>AinShams University</div>
+    <div class="Faculity"><b>Faculity : </b>Computer And Information Science</div>
+    <div class="graduation"><b>Graduation Year : </b>2027</div>
+    </div>
+  </section>
+
+<div class="partition">
+  <div class="partition-header" onclick="togglePartition(this)">
+    Skills <span class="arrow">&#9662;</span>
+  </div>
+  <div class="content skills">
+    <ul>
+      <li><span class="icon">💻</span> HTML & CSS</li>
+      <li><span class="icon">🖥</span> JavaScript (ES6+)</li>
+      <li><span class="icon">🎨</span> Bootstrap & Tailwind</li>
+      <li><span class="icon">⚙</span> C++</li>
+      <li><span class="icon">🐍</span> Python</li>
+      <li><span class="icon">☕</span> Java</li>
+      <li><span class="icon">🗄</span> SQL & Database Design</li>
+      <li><span class="icon">🔗</span> Git & GitHub</li>
+    </ul>
+  </div>
+</div>
+
+
+
+
+<div class="partition">
+  <div class="partition-header" onclick="togglePartition(this)">Projects <span class="arrow">&#9662</span></div>
+  <div class="content">
+    
+    <div class="partition">
+      <div class="partition-header" id="BikoPark" onclick="togglePartition(this)">Biko Park<span class="arrow">&#9662</span></div>
+      <div class="content"> Used: C++, SFML <br>
+         Created a multiplayer puzzle platformer game inspired by Biko Park , <br> supporting 4 players
+         with various difficulty levels and cooperative gameplay logic <br><br>
+        <video controls ><source src="pics/Biko Park.mp4"></video>
+      </div>
+         
+    </div>
+
+    <div class="partition">
+      <div class="partition-header" id="VezeetaSystem" onclick="togglePartition(this)">Vezeeta System <span class="arrow">&#9662</span></div>
+      <div class="content"> Used: Python, tkinter <br>
+        Created a system for a clinic to book appointments with doctors <br><br>
+        <video controls ><source src="pics/vezeeta system project.mp4"></video>
+      </div>
+    </div>
+
+    <div class="partition">
+      <div class="partition-header" id="Chess" onclick="togglePartition(this)">Chess Game<span class="arrow">&#9662</span></div>
+      <div class="content"> Used: Java ,jfx <br>
+         Developed a fully playable chess game with full rule implementation, turn-based logic, and
+         graphical board interface <br><br>
+         <video controls ><source src="pics/chess.mp4"></video>
+        </div>
+    </div>
+
+    <div class="partition">
+      <div class="partition-header" id="Bubble" onclick="togglePartition(this)">Bubble<span class="arrow">&#9662</span></div>
+      <div class="content">Used: Android, Kotlin, Firebase Realtime Database, Firestore <br>
+         Built a real-time messaging app with support for text ,images and voice notes, message scrolling,
+         and offline storage.<br><br>
+         <video id="BubbleVideo" controls ><source src="pics/Bubble.mp4"></video>
+        </div>
+    </div>
+
+    <div class="partition">
+      <div class="partition-header" id="Obesity" onclick="togglePartition(this)">Obesity Prediction<span class="arrow">&#9662</span></div>
+      <div class="content">Used: Python, Scikit-learn, Pandas <br>
+           Analyzed health and lifestyle data from Mexico, Peru, and Colombia to classify obesity levels
+           using classification algorithms like KNN, SVM, and RandomForest
+          <video controls ><source src="pics/AI.mp4"></video>
+          </div>
+    </div>
+
+
+  </div>
+</div>
+
+
+<div class="partition">
+  <div class="partition-header" onclick="togglePartition(this)">
+    Certificates <span class="arrow">&#9662;</span>
+  </div>
+  <div class="content">
+    <div class="certificates">
+      <!-- Certificate 1 -->
+      <div class="certificate-card">
+        <img src="pics/ml certificates11.png" alt="Machine Learning Certificate">
+        <h3>Machine Learning Certificate</h3>
+        <p>Completed Machine Learning Summer Training with APPLAI Student Activity.</p>
+      </div>
+
+      <!-- Certificate 2 -->
+      <div class="certificate-card">
+        <img src="pics/Python Course.jpg" alt="Python for Data Science">
+        <h3>Python for Data Science</h3>
+        <p>Learned Python fundamentals, data analysis with Pandas, and data visualization techniques.</p>
+      </div>
+
+      <!-- Certificate 3 -->
+      <div class="certificate-card">
+        <img src="pics/Sp Contest certificate.jpg" alt="Sp contest">
+        <h3>Structured Programming Contest</h3>
+        <p>Participated in a structured programming contest and got the third place.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+<div class="partition">
+  <div class="partition-header" onclick="togglePartition(this)">
+    Contact Me <span class="arrow">&#9662;</span>
+  </div>
+  <div class="content">
+    <div class="social-links">
+
+      <a href="https://www.linkedin.com/in/mustafa-kafrawy-381762317" target="_blank" class="social-link">
+        <img src="https://cdn-icons-png.flaticon.com/512/174/174857.png" alt="LinkedIn" class="icon"> LinkedIn
+      </a>
+
+      <a href="https://github.com/mustafakafrawy64" target="_blank" class="social-link">
+        <img src="https://cdn-icons-png.flaticon.com/512/25/25231.png" alt="GitHub" class="icon"> GitHub
+      </a>
+
+      <a href="mailto:mustafa.kafrawy123@gmail.com" class="social-link">
+        <img src="https://cdn-icons-png.flaticon.com/512/732/732200.png" alt="Email" class="icon"> Email
+      </a>
+    </div>
+
+
+    <div class="resume-download">
+      <a href="Mustafa_El_Kafrawy_Resume.pdf" download class="download-btn">📄 Download Resume</a>
+    </div>
+  </div>
+</div>
+
+
+<script defer src="script.js"></script>
+</body>
+</html>
