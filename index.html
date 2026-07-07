@@ -15,33 +15,81 @@
 
   <button id="theme-toggle" class="theme-toggle">🌙 Dark Mode</button>
 
-  <section class="intro">
-    <img src="pics/Mustafa.jpg" alt="Mustafa" class="myImage">
+  <header class="intro">
+    <img src="pics/Mustafa.jpg" alt="Mustafa Mohamed El Kafrawy" class="myImage">
     <div class="info">
-      <div class="name"><b>Name : </b>Mustafa Mohamed El Kafrawy</div>
-      <div class="phonenumber"><b>Phone Number : </b>01001288443</div>
-      <div class="email"><b>Email : </b>mustafa.kafrawy123@gmail.com</div>
-      <div class="UNI"><b>University : </b>AinShams University</div>
-      <div class="Faculity"><b>Faculity : </b>Computer And Information Science</div>
-      <div class="graduation"><b>Graduation Year : </b>2027</div>
+      <h1 class="name">Mustafa Mohamed El Kafrawy</h1>
+      <p class="title">Computer Science Student &middot; Aspiring Software Developer</p>
+      <p class="summary">
+        Computer and Information Science student at Ain Shams University (expected graduation 2027),
+        focused on building practical, real-world applications across web, mobile, and AI. Comfortable
+        working across the stack — from game logic in C++ to real-time mobile apps in Kotlin/Flutter to
+        machine learning pipelines in Python — with a track record of shipping complete, working projects
+        rather than just prototypes.
+      </p>
+      <ul class="contact-list">
+        <li><span class="icon">📞</span> +20 100 128 8443</li>
+        <li><span class="icon">📧</span> <a href="mailto:mustafa.kafrawy123@gmail.com">mustafa.kafrawy123@gmail.com</a>
+        </li>
+        <li><span class="icon">🎓</span> Ain Shams University — Faculty of Computer &amp; Information Science</li>
+        <li><span class="icon">📅</span> Expected Graduation: 2027</li>
+      </ul>
     </div>
-  </section>
+  </header>
+
+  <!-- Education -->
+  <div class="partition">
+    <div class="partition-header" onclick="togglePartition(this)" role="button" tabindex="0" aria-expanded="false">
+      Education <span class="arrow">&#9662;</span>
+    </div>
+    <div class="content">
+      <h3>Bachelor of Computer Science</h3>
+      <p>Ain Shams University — Faculty of Computer and Information Science<br>
+        Expected Graduation: 2027</p>
+    </div>
+  </div>
+
+  <!-- Languages -->
+  <div class="partition">
+    <div class="partition-header" onclick="togglePartition(this)" role="button" tabindex="0" aria-expanded="false">
+      Languages <span class="arrow">&#9662;</span>
+    </div>
+    <div class="content">
+      <ul>
+        <li><span class="icon">🗣</span> Arabic — Native</li>
+        <li><span class="icon">🗣</span> English — Professional Working Proficiency</li>
+      </ul>
+    </div>
+  </div>
 
   <!-- Skills -->
   <div class="partition">
-    <div class="partition-header" onclick="togglePartition(this)">
+    <div class="partition-header" onclick="togglePartition(this)" role="button" tabindex="0" aria-expanded="false">
       Skills <span class="arrow">&#9662;</span>
     </div>
     <div class="content skills">
+      <h3>Programming Languages</h3>
       <ul>
-        <li><span class="icon">💻</span> HTML & CSS</li>
-        <li><span class="icon">🖥</span> JavaScript (ES6+)</li>
-        <li><span class="icon">🎨</span> Bootstrap & Tailwind</li>
-        <li><span class="icon">⚙</span> C++</li>
-        <li><span class="icon">🐍</span> Python</li>
-        <li><span class="icon">☕</span> Java</li>
-        <li><span class="icon">🗄</span> SQL & Database Design</li>
-        <li><span class="icon">🔗</span> Git & GitHub</li>
+        <li><span class="icon">⚙</span> C++ <span class="level">Advanced</span></li>
+        <li><span class="icon">☕</span> Java <span class="level">Advanced</span></li>
+        <li><span class="icon">🐍</span> Python <span class="level">Advanced</span></li>
+        <li><span class="icon">🖥</span> JavaScript (ES6+) <span class="level">Intermediate</span></li>
+      </ul>
+
+      <h3>Tools &amp; Technologies</h3>
+      <ul>
+        <li><span class="icon">💻</span> HTML &amp; CSS <span class="level">Intermediate</span></li>
+        <li><span class="icon">🎨</span> Bootstrap &amp; Tailwind <span class="level">Intermediate</span></li>
+        <li><span class="icon">🔥</span> Firebase &amp; Android SDK <span class="level">Intermediate</span></li>
+        <li><span class="icon">🗄</span> SQL &amp; Database Design <span class="level">Intermediate</span></li>
+        <li><span class="icon">🔗</span> Git &amp; GitHub <span class="level">Advanced</span></li>
+      </ul>
+
+      <h3>Soft Skills</h3>
+      <ul>
+        <li><span class="icon">🧩</span> Problem Solving</li>
+        <li><span class="icon">🤝</span> Teamwork</li>
+        <li><span class="icon">💬</span> Communication</li>
       </ul>
     </div>
   </div>
@@ -50,16 +98,17 @@
 
   <!-- Projects -->
   <div class="partition">
-    <div class="partition-header" onclick="togglePartition(this)">Projects <span class="arrow">&#9662</span></div>
+    <div class="partition-header" onclick="togglePartition(this)" role="button" tabindex="0" aria-expanded="false">
+      Projects <span class="arrow">&#9662</span></div>
     <div class="content">
 
       <div class="partition">
-        <div class="partition-header" id="BikoPark" onclick="togglePartition(this)">Biko Park<span
-            class="arrow">&#9662</span></div>
+        <div class="partition-header" id="BikoPark" onclick="togglePartition(this)" role="button" tabindex="0"
+          aria-expanded="false">Biko Park<span class="arrow">&#9662</span></div>
         <div class="content"> Used: C++, SFML <br>
           Created a multiplayer puzzle platformer game inspired by Biko Park , <br> supporting 4 players
           with various difficulty levels and cooperative gameplay logic <br><br>
-          <video controls>
+          <video controls preload="none">
             <source src="pics/Biko Park.mp4">
           </video>
         </div>
@@ -67,35 +116,35 @@
       </div>
 
       <div class="partition">
-        <div class="partition-header" id="VezeetaSystem" onclick="togglePartition(this)">Vezeeta System <span
-            class="arrow">&#9662</span></div>
+        <div class="partition-header" id="VezeetaSystem" onclick="togglePartition(this)" role="button" tabindex="0"
+          aria-expanded="false">Vezeeta System <span class="arrow">&#9662</span></div>
         <div class="content"> Used: Python, tkinter <br>
           Created a system for a clinic to book appointments with doctors <br><br>
-          <video controls>
+          <video controls preload="none">
             <source src="pics/vezeeta system project.mp4">
           </video>
         </div>
       </div>
 
       <div class="partition">
-        <div class="partition-header" id="Chess" onclick="togglePartition(this)">Chess Game<span
-            class="arrow">&#9662</span></div>
+        <div class="partition-header" id="Chess" onclick="togglePartition(this)" role="button" tabindex="0"
+          aria-expanded="false">Chess Game<span class="arrow">&#9662</span></div>
         <div class="content"> Used: Java ,jfx <br>
           Developed a fully playable chess game with full rule implementation, turn-based logic, and
           graphical board interface <br><br>
-          <video controls>
+          <video controls preload="none">
             <source src="pics/chess.mp4">
           </video>
         </div>
       </div>
 
       <div class="partition">
-        <div class="partition-header" id="Bubble" onclick="togglePartition(this)">Bubble<span
-            class="arrow">&#9662</span></div>
-        <div class="content">Used: Android, Kotlin, Firebase Realtime Database, Firestore <br>
-          Built a real-time messaging app with support for text ,images and voice notes, message scrolling,
+        <div class="partition-header" id="Bubble" onclick="togglePartition(this)" role="button" tabindex="0"
+          aria-expanded="false">Bubble<span class="arrow">&#9662</span></div>
+        <div class="content">Used: Android, Java, Firebase Realtime Database, Firestore <br>
+          Built a real-time messaging app with support for text, images, and voice notes, message scrolling,
           and offline storage.<br><br>
-          <video id="BubbleVideo" controls>
+          <video id="BubbleVideo" controls preload="none">
             <source src="pics/Bubble.mp4">
           </video>
         </div>
@@ -103,13 +152,26 @@
 
 
       <div class="partition">
-        <div class="partition-header" id="Obesity" onclick="togglePartition(this)">Obesity Prediction<span
-            class="arrow">&#9662</span></div>
+        <div class="partition-header" id="Obesity" onclick="togglePartition(this)" role="button" tabindex="0"
+          aria-expanded="false">Obesity Prediction<span class="arrow">&#9662</span></div>
         <div class="content">Used: Python, Scikit-learn, Pandas <br>
           Analyzed health and lifestyle data from Mexico, Peru, and Colombia to classify obesity levels
           using classification algorithms like KNN, SVM, and RandomForest
-          <video controls>
+          <video controls preload="none">
             <source src="pics/AI.mp4">
+          </video>
+        </div>
+      </div>
+
+      <div class="partition">
+        <div class="partition-header" id="ToDo" onclick="togglePartition(this)" role="button" tabindex="0"
+          aria-expanded="false">ToDo App<span class="arrow">&#9662</span></div>
+        <div class="content">Used: Flutter, AI Integration, Local Notifications <br>
+          Built a full-featured task management app with an AI chat assistant that creates tasks for you,
+          plus built-in alarms and notifications for reminders. Includes a dedicated page for tracking the
+          5 daily prayers and a separate page for organizing study sessions. <br><br>
+          <video id="ToDoVideo" controls preload="none">
+            <source src="pics/ToDo Project.mp4">
           </video>
         </div>
       </div>
@@ -120,35 +182,35 @@
 
   <!-- Certificates -->
   <div class="partition">
-    <div class="partition-header" onclick="togglePartition(this)">
+    <div class="partition-header" onclick="togglePartition(this)" role="button" tabindex="0" aria-expanded="false">
       Certificates <span class="arrow">&#9662;</span>
     </div>
     <div class="content">
       <div class="certificates">
         <!-- Certificate 1 -->
         <div class="certificate-card">
-          <img src="pics/ml certificates11.png" alt="Machine Learning Certificate">
+          <img src="pics/ml certificates11.png" alt="Machine Learning Certificate" loading="lazy">
           <h3>Machine Learning Certificate</h3>
           <p>Completed Machine Learning Summer Training with APPLAI Student Activity.</p>
         </div>
 
         <!-- Certificate 2 -->
         <div class="certificate-card">
-          <img src="pics/Python Course.jpg" alt="Python for Data Science">
+          <img src="pics/Python Course.jpg" alt="Python for Data Science" loading="lazy">
           <h3>Python for Data Science</h3>
           <p>Learned Python fundamentals, data analysis with Pandas, and data visualization techniques.</p>
         </div>
 
         <!-- Certificate 3 -->
         <div class="certificate-card">
-          <img src="pics/Sp Contest certificate.jpg" alt="Sp contest">
+          <img src="pics/Sp Contest certificate.jpg" alt="Sp contest" loading="lazy">
           <h3>Structured Programming Contest</h3>
           <p>Participated in a structured programming contest and got the third place.</p>
         </div>
 
-          <!-- Certificate  4-->
+        <!-- Certificate  4-->
         <div class="certificate-card">
-          <img src="pics/Iclub certificate .jpg" alt="Front-end Summer Training">
+          <img src="pics/Iclub certificate .jpg" alt="Front-end Summer Training" loading="lazy">
           <h3>Front-end Summer Training</h3>
           <p>Completed Front-end Summer Training with Iclub Student Activity.</p>
         </div>
@@ -159,17 +221,18 @@
 
   <!-- Contact Me  -->
   <div class="partition">
-    <div class="partition-header" onclick="togglePartition(this)">
+    <div class="partition-header" onclick="togglePartition(this)" role="button" tabindex="0" aria-expanded="false">
       Contact Me <span class="arrow">&#9662;</span>
     </div>
     <div class="content">
       <div class="social-links">
 
-        <a href="https://www.linkedin.com/in/mustafa-kafrawy-381762317" target="_blank" class="social-link">
+        <a href="https://www.linkedin.com/in/mustafa-kafrawy-381762317" target="_blank" rel="noopener noreferrer"
+          class="social-link">
           <img src="https://cdn-icons-png.flaticon.com/512/174/174857.png" alt="LinkedIn" class="icon"> LinkedIn
         </a>
 
-        <a href="https://github.com/mustafakafrawy64" target="_blank" class="social-link">
+        <a href="https://github.com/mustafakafrawy64" target="_blank" rel="noopener noreferrer" class="social-link">
           <img src="https://cdn-icons-png.flaticon.com/512/25/25231.png" alt="GitHub" class="icon"> GitHub
         </a>
 
@@ -180,7 +243,7 @@
 
 
       <div class="resume-download">
-        <a href="Mustafa_El_Kafrawy_Resume.pdf" download class="download-btn">📄 Download Resume</a>
+        <a href="Mustafa Mohamed El Kafrawy.pdf" download class="download-btn">📄 Download CV</a>
       </div>
     </div>
   </div>

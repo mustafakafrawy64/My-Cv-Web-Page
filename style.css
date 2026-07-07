@@ -42,9 +42,64 @@ body {
 
 .name {
   font-size: 28px;
+  margin: 0;
 }
 
-.phonenummber {
+.title {
+  font-size: 16px;
+  font-weight: 600;
+  color: #0147ff;
+  margin: 4px 0 12px;
+}
+
+.summary {
+  font-size: 15px;
+  line-height: 1.6;
+  color: #444;
+  margin: 0 0 14px;
+  max-width: 600px;
+}
+
+.contact-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 15px;
+}
+
+.contact-list a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.contact-list a:hover {
+  text-decoration: underline;
+}
+
+.level {
+  margin-left: auto;
+  font-size: 13px;
+  font-weight: 600;
+  color: #0147ff;
+  background: #eef1ff;
+  padding: 2px 10px;
+  border-radius: 12px;
+}
+
+.content h3 {
+  font-size: 16px;
+  margin: 14px 0 6px;
+  color: #0147ff;
+}
+
+.content h3:first-child {
+  margin-top: 6px;
+}
+
+.phonenumber {
   font-size: 20px;
   color: #444;
 }
@@ -68,7 +123,7 @@ body {
     font-size: 22px;
   }
 
-  .phonenummber {
+  .phonenumber {
     font-size: 18px;
   }
 }
@@ -175,7 +230,8 @@ body {
   margin: 10px auto;
 }
 
-#BubbleVideo {
+#BubbleVideo,
+#ToDoVideo {
   max-height: 500px;
   width: 100%;
   max-width: 90%;
@@ -187,7 +243,9 @@ body {
 
 
 @media (max-width: 600px) {
-  #BubbleVideo {
+
+  #BubbleVideo,
+  #ToDoVideo {
     max-height: 250px;
   }
 }
@@ -247,6 +305,24 @@ body {
   display: flex;
   justify-content: space-between;
   align-items: center;
+}
+
+#ToDo {
+  background-color: #46c0d6;
+  cursor: pointer;
+  padding: 16px 20px;
+  font-size: 18px;
+  font-weight: bold;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.partition-header:focus-visible,
+.theme-toggle:focus-visible,
+.social-link:focus-visible {
+  outline: 3px solid #ffbd2e;
+  outline-offset: 2px;
 }
 
 .social-links {
@@ -479,6 +555,10 @@ body.darkmode .partition-header {
   gap: 8px;
 }
 
+.skills li .level {
+  margin-left: auto;
+}
+
 .skills .icon {
   font-size: 22px;
 }
@@ -504,4 +584,22 @@ body.darkmode .social-link img {
 
 body.darkmode .social-link img {
   filter: invert(1) brightness(1.2);
+}
+
+body.darkmode .title {
+  color: #7ea6ff;
+}
+
+body.darkmode .summary,
+body.darkmode .contact-list {
+  color: #ddd;
+}
+
+body.darkmode .content h3 {
+  color: #7ea6ff;
+}
+
+body.darkmode .level {
+  color: #7ea6ff;
+  background: #1c2540;
 }
